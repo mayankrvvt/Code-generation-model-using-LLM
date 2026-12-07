@@ -29,7 +29,7 @@ Transforming natural language into working Python code using a fine-tuned Large 
 
 
 # 1. Clone the repository
-git clone https://github.com/arn897/Code-generation-model-using-llm.git
+git clone [https://github.com/mayankrvvt/Code-generation-model-using-LLM.git]
 cd code-generation-llm
 
 # 2. (Optional) Create and activate virtual environment
